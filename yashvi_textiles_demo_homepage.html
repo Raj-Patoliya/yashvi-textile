@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yashvi Textiles – Couture Bridal Collection</title>
+
+  <!-- BOOTSTRAP -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- FONTS -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Crimson+Text:wght@400;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: 'Crimson Text', serif;
+      background-color: #f4efe9;
+      overflow-x: hidden;
+    }
+
+    /* ---------------- HERO SECTION ---------------- */
+    .hero {
+      background: url('10.png') no-repeat center center/cover;
+      height: 100vh;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    @media screen and (min-width: 768px) {
+      .hero {
+        background: url('10.png') no-repeat;
+      }
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background:   rgba(63, 52, 52, 0.55);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      color: #f8e9d8;
+      text-shadow: 0 4px 12px rgba(0,0,0,0.6);
+    }
+
+    .hero-content h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+
+    .hero-content p {
+      font-size: 1.4rem;
+      margin-top: 10px;
+      opacity: 0.95;
+    }
+
+    .gold-btn {
+      background: linear-gradient(90deg, #d4af37, #b9952b);
+      color: #4a0000;
+      font-weight: bold;
+      border: none;
+      padding: 10px 24px;
+      margin-bottom: 1rem;
+      font-size: 1rem;
+      border-radius: 40px;
+      transition: 0.3s;
+    }
+
+    .gold-btn:hover {
+      background: linear-gradient(90deg, #e2c65b, #c49f34);
+      transform: scale(1.05);
+    }
+
+    /* ---------------- SECTION TITLES ---------------- */
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      color: #7a0a0a;
+      text-align: center;
+      margin-bottom: 2rem;
+      position: relative;
+    }
+
+    .section-title::after {
+      content: "";
+      width: 90px;
+      height: 4px;
+      background: #d4af37;
+      display: block;
+      margin: 12px auto 0;
+      border-radius: 2px;
+    }
+
+    /* ---------------- CARDS ---------------- */
+    .bridal-card {
+      border: none;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #fff;
+      box-shadow: 0 8px 22px rgba(0,0,0,0.1);
+      transition: 0.4s ease;
+    }
+
+    .bridal-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 12px 26px rgba(0,0,0,0.18);
+    }
+
+    .bridal-card img {
+      max-height: 420px;
+      object-fit: cover;
+    }
+
+    .card-body h5 {
+      font-family: "Playfair Display";
+      font-size: 1.5rem;
+      color: #5a0000;
+    }
+
+    .card-body p {
+      font-size: 1rem;
+      opacity: 0.85;
+    }
+
+    /* ---------------- FOOTER ---------------- */
+    .footer {
+      background: #4a0000;
+      padding: 50px 0;
+      text-align: center;
+      color: #f5e4d2;
+      font-size: 1.1rem;
+    }
+
+    .footer a {
+      color: #d4af37;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 22px;
+      right: 22px;
+      z-index: 9999;
+    }
+
+    .floating-whatsapp img {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+      transition: 0.3s;
+    }
+
+    .floating-whatsapp img:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a class="floating-whatsapp" href="https://wa.me/919537276199" target="_blank">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp">
+  </a>
+
+  <!-- ------------------------------------------------ HERO ------------------------------------------------ -->
+  <section class="hero">
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+      <h1>Yashvi Textiles</h1>
+      <p>Luxury Couture Bridal Lehengas • Handcrafted Royal Zari Work</p>
+      <a href="#collections" class="btn gold-btn mt-3">Explore Couture Collection</a>
+    </div>
+  </section>
+
+  <!-- ------------------------------------------- COLLECTIONS SECTION ------------------------------------------- -->
+  <section id="collections" class="container py-5">
+    <h2 class="section-title">Bridal & Couture Collections</h2>
+
+    <div class="row g-4">
+
+      <!-- CARD 1 -->
+      <div class="col-md-4">
+        <div class="bridal-card">
+          <img src="2.webp" class="w-100 h-100" style="min-height: 600px;"  />
+          <div class="card-body text-center">
+            <h5>Royal Bridal Lehengas</h5>
+            <p>Intricate zari, dabka, nakshi and Swarovski embroidery in deep red–gold tones.</p>
+            <a href="#" class="btn btn-sm gold-btn">View Collection</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2 -->
+      <div class="col-md-4">
+        <div class="bridal-card">
+          <img src="11.webp" class="w-100" style="min-height: 600px;" />
+          <div class="card-body text-center">
+            <h5>Heritage Sarees</h5>
+            <p>Opulent Banarasi, Kanjivaram & Organza sarees woven with tradition.</p>
+            <a href="#" class="btn btn-lg gold-btn">Explore Sarees</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="col-md-4">
+        <div class="bridal-card">
+          <img src="12.jpg" class="w-100" style="min-height: 600px;" />
+          <div class="card-body text-center">
+            <h5>Festive Couture</h5>
+            <p>Vibrant handcrafted lehengas perfect for weddings & celebrations.</p>
+            <a href="#" class="btn gold-btn ">See More</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ------------------------------------------- CONTACT ------------------------------------------- -->
+  <section class="container py-5">
+    <h2 class="section-title">Contact Us</h2>
+
+    <p class="text-center fs-5">Book an appointment, customise your bridal lehenga, or visit our couture store.</p>
+
+    <div class="text-center mt-4">
+
+      <!-- OWNER NAME -->
+      <p class="fw-bold mb-2" style="font-size: 1.3rem;">
+        👤 Owner: <span style="color:#7a0a0a;">Kalpesh Dhameliya</span>
+      </p>
+
+      <!-- PHONE -->
+      <p class="fw-bold mb-2" style="font-size: 1.3rem;">📞 +91 95372 76199</p>
+
+      <!-- WHATSAPP BUTTON -->
+      <a href="https://wa.me/919537276199" target="_blank"
+         class="btn gold-btn mt-2" style="border-radius:40px; padding:10px 26px; font-size:1.1rem;">
+         💬 Chat on WhatsApp
+      </a>
+
+      <!-- ADDRESS -->
+      <p class="mt-4 fs-5">
+        📍 <strong>
+        3rd Floor, 81-82, Sai Krupa Industrial Society,<br>
+        Nr. HTC Market, Opp. SMC Open Plot, Anjana Farm,<br>
+        Surat, 395002
+        </strong>
+      </p>
+
+      <!-- GOOGLE MAPS BUTTON -->
+      <a href="https://www.google.com/maps/place/Yashvi+Textiles/@21.187528,72.8478162,959m/data=!3m3!1e3!4b1!5s0x3be04e4d1c84c6a5:0x9828c610e4e0b8b!4m6!3m5!1s0x3be04fc7a49e6019:0x6bbdd70b39feda9a!8m2!3d21.187528!4d72.8503911!16s%2Fg%2F11jlh4bs3v"
+         target="_blank"
+         class="btn gold-btn mt-3"
+         style="border-radius:40px; padding:10px 26px; font-size:1.1rem;">
+         📌 View on Google Maps
+      </a>
+
+      <!-- EMAIL -->
+      <p class="mt-4 fs-5">
+        ✉️ <strong>Email:</strong> 
+        <a href="mailto:yt2016surat@gmail.com" style="color:#7a0a0a; text-decoration:none;">
+          yt2016surat@gmail.com
+        </a>
+      </p>
+
+    </div>
+  </section>
+
+  <!-- ------------------------------------------- FOOTER ------------------------------------------- -->
+  <footer class="footer">
+    <p>© 2025 Yashvi Textiles • All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
